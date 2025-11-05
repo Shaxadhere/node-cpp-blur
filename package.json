@@ -1,0 +1,41 @@
+{
+  "name": "@shaxaddd/node-cpp-blur",
+  "version": "1.0.0",
+  "description": "High-performance box blur implemented in C++ (N-API) for Node.js",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "build/Release/*.node",
+    "index.js",
+    "index.d.ts",
+    "src/",
+    "binding.gyp"
+  ],
+  "scripts": {
+    "install": "node-gyp rebuild",
+    "build": "node-gyp rebuild",
+    "test": "node test/smoke.js",
+    "lint": "echo 'no linter configured'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shaxadhere/node-cpp-blur.git"
+  },
+  "keywords": [
+    "node-addon",
+    "napi",
+    "image",
+    "blur",
+    "native",
+    "c++"
+  ],
+  "author": "shaxaddd",
+  "license": "MIT",
+  "dependencies": {
+    "node-addon-api": "^5.0.0"
+  },
+  "gypfile": true,
+  "devDependencies": {
+    "node-gyp": "^9.0.0"
+  }
+}
